@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 6 Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Week 6 JavaScript Assignment</h1>
+    </header>
+
+    <main>
+        <section class="interactive-section">
+            <h2>Interactive Section</h2>
+            <p id="dynamic-text">Click the button below to change this text!</p>
+            <button id="change-text-btn">Change Text</button>
+        </section>
+
+        <section class="interactive-section">
+            <h2>Toggle Section</h2>
+            <button id="toggle-btn">Toggle Info</button>
+            <div id="info-box" class="hidden">
+                <p>This is a hidden information box. It becomes visible when you click the "Toggle Info" button. This demonstrates a simple interactive feature.</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="form-section">
+            <h2>Custom Form Validation</h2>
+            <form id="assignment-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                    <span class="error-message" id="name-error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" name="email">
+                    <span class="error-message" id="email-error"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password">
+                    <span class="error-message" id="password-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit">Submit Form</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Week 6 Assignment</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
